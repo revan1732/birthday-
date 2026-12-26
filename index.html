@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Priyanka</title>
+<meta name="claude:search" content="A birthday surprise page with a heart tapping game, a gift box, a cake with candles to blow out, and a wish card. Pink theme with confetti and floating hearts.">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="step active">
+    <p>A tiny surprise for you</p>
+    <h1>Hey Beautiful</h1>
+    <p>Today is not just another day. It is the day my favorite person came into this world.</p>
+    <button class="btn" onclick="show(1)">Open your surprise 💝</button>
+  </section>
+
+  <section class="step">
+    <h2>First catch heart</h2>
+    <p>Tap the heart 5 times to unlock your birthday wish.<br>Caught: <b id="score">0</b>/5</p>
+    <div id="arena"><button id="catch" aria-label="Catch heart">💖</button></div>
+  </section>
+
+  <section class="step">
+    <h2>A gift for you</h2>
+    <p>Tap the gift box gently.</p>
+    <button class="gift" id="gift" aria-label="Open gift"><span class="lid"></span></button>
+    <p id="giftMsg" hidden><b>Inside this gift is my love, my prayers, and my forever smile for you. 🥺❤️</b></p>
+  </section>
+
+  <section class="step">
+    <h2>Make a wish</h2>
+    <div id="party" style="width:100%;max-width:600px">
+<div class="scene">
+<img class="friend dudu" src="bubu.png" alt="Bubu">
+<svg viewBox="0 80 736 980" width="100%" style="display:block;border-radius:18px" role="img" aria-label="Pink and gold butterfly birthday cake with candles">
+<defs><radialGradient id="glow" cy=".7"><stop offset=".2" stop-color="#fffbe0"/><stop offset=".6" stop-color="#ffb300"/><stop offset="1" stop-color="#ff4d00"/></radialGradient></defs>
+<image href="cake.jpg" width="736" height="1104"/><rect x="243" y="428" width="14" height="72" rx="4" fill="#fff" stroke="#d4a437" stroke-width="3"/><path d="M244 452l12-8M244 476l12-8" stroke="#e86a9a" stroke-width="5"/><ellipse class="fire" cx="250" cy="406" rx="11" ry="22" fill="url(#glow)"/><path class="smoke" d="M250 420q-18-24 0-46t0-46" fill="none" stroke="#666" stroke-width="5"/><rect x="368" y="428" width="14" height="72" rx="4" fill="#fff" stroke="#d4a437" stroke-width="3"/><path d="M369 452l12-8M369 476l12-8" stroke="#e86a9a" stroke-width="5"/><ellipse class="fire" cx="375" cy="406" rx="11" ry="22" fill="url(#glow)"/><path class="smoke" d="M375 420q-18-24 0-46t0-46" fill="none" stroke="#666" stroke-width="5"/><rect x="483" y="428" width="14" height="72" rx="4" fill="#fff" stroke="#d4a437" stroke-width="3"/><path d="M484 452l12-8M484 476l12-8" stroke="#e86a9a" stroke-width="5"/><ellipse class="fire" cx="490" cy="406" rx="11" ry="22" fill="url(#glow)"/><path class="smoke" d="M490 420q-18-24 0-46t0-46" fill="none" stroke="#666" stroke-width="5"/>
+<path class="puff" d="M0 470q110-70 225-60M0 560q130-40 235-120M736 470q-110-70-225-60M736 560q-130-40-235-120" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+</svg>
+<img class="friend bubu" src="dudu.png" alt="Dudu">
+</div></div>
+    <button class="btn" id="blow">Blow the candle 🕯️</button>
+  </section>
+
+  <section class="step">
+    <h2>Happy Birthday Priyanka 🎂</h2>
+    <p>On your special day, I just want to remind you what a beautiful soul you are. May your smile never fade, your heart always stay happy, and your life be filled with countless reasons to celebrate. ❤️</p>
+    <p>May God bless you with endless happiness, good health, success, peace, and everything your heart silently wishes for. May He guide you at every step, protect you from every hardship, and shower His blessings upon you always.</p>
+    <p>You deserve all the beautiful things life has to offer. Keep glowing, keep smiling, and never stop being the wonderful person you are. Wishing you a birthday as beautiful and special as you! ❤️✨</p>
+    <button class="btn" onclick="show(5)">Open your wish card 💌</button>
+  </section>
+
+  <section class="step">
+    <div class="card">
+      <h2>My Special One ❤️</h2>
+      <p>May your days be bright, your heart be light, and this year bring you everything you’ve been hoping for. 🌟</p>
+      <p><br>Forever yours,<br><b id="sender"></b></p>
+    </div>
+    
+    
+    <button class="btn" onclick="show(6); document.getElementById('clip').play()">One last surprise 🎬</button>
+  </section>
+  <section class="step">
+    <h2>One last surprise 🎬</h2>
+    <video id="clip" src="video.mp4" controls playsinline preload="metadata" style="width:100%;max-width:340px;max-height:70vh;border-radius:16px;background:#000"></video>
+    <button class="btn" onclick="location.reload()">Replay magic ✨</button>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

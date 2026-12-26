@@ -1,0 +1,43 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Poppins,sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px 14px;overflow-x:hidden;color:#2a0a1d;text-align:center;background:linear-gradient(#ffdde8,#ffd1dc,#f7a8c8) fixed}
+h1,h2{font-family:Pacifico,cursive;font-weight:400;line-height:1.35;font-size:clamp(2.1rem,9vw,3.8rem)}
+p{line-height:1.7}
+main{position:relative;z-index:2;width:100%;max-width:720px;min-height:540px;display:flex;align-items:center;padding:32px 20px;border-radius:32px;background:rgba(255,255,255,.45);backdrop-filter:blur(14px);box-shadow:0 25px 60px rgba(121,0,65,.25)}
+.step{display:none;width:100%}
+.step.active{display:flex;flex-direction:column;align-items:center;gap:22px;animation:popIn .8s ease}
+@keyframes popIn{from{opacity:0;transform:translateY(30px) scale(.95)}}
+.btn{font:700 1rem Poppins,sans-serif;border:0;border-radius:40px;padding:15px 30px;background:#d91e6b;color:#fff;cursor:pointer;box-shadow:0 10px 25px rgba(217,30,107,.35)}
+#arena{position:relative;width:100%;height:280px;border-radius:24px;background:rgba(255,255,255,.4)}
+#catch{position:absolute;left:40%;top:40%;width:70px;height:70px;font-size:3rem;border:0;background:none;cursor:pointer;touch-action:manipulation}
+.gift{position:relative;width:150px;height:115px;margin-top:40px;border:0;border-radius:18px;cursor:pointer;background:linear-gradient(90deg,transparent 40%,#fff4b8 40% 60%,transparent 60%),#ff3f8f;animation:bounce 1.5s infinite}
+.lid{position:absolute;top:-30px;left:-12px;width:174px;height:36px;border-radius:14px;background:#ff1f7a;transition:.5s}
+.open .lid{transform:rotate(-25deg) translate(-35px,-45px)}
+@keyframes bounce{50%{transform:translateY(-12px)}}
+.cake{position:relative;width:210px;height:175px}
+.cake i{position:absolute;display:block}
+.base{bottom:0;width:210px;height:85px;background:#ff3f8f;border-radius:18px 18px 28px 28px}
+.top{bottom:65px;width:210px;height:40px;background:#fff7fb;border-radius:50%}
+.candle{bottom:85px;left:96px;width:18px;height:50px;border-radius:8px;background:repeating-linear-gradient(45deg,#fff 0 6px,#ff4d94 6px 12px)}
+#flame{bottom:136px;left:95px;width:20px;height:30px;border-radius:50%;background:radial-gradient(#fff7a1 20%,#ffb300 60%,#ff4d00);animation:flame .25s infinite alternate}
+@keyframes flame{to{transform:scale(1.15) rotate(4deg)}}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;max-width:440px}
+figure{background:#fff;padding:7px 7px 10px;border-radius:8px;font-size:.9rem}
+figure img,.empty{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1;object-fit:cover;margin-bottom:6px;background:#ffe3ec}
+.card{width:100%;max-width:380px;padding:30px 22px;border:6px double #d91e6b;border-radius:14px;background:#fff4d6}
+.fly,.bit{position:fixed;pointer-events:none}
+.fly{bottom:-40px;z-index:1;animation:rise linear forwards}
+@keyframes rise{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+.bit{top:-20px;width:9px;height:15px;z-index:9;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+.scene{display:flex;align-items:flex-end;justify-content:center}
+.scene svg{width:48%;flex:none}
+.friend{width:28%;min-width:0;margin:0 -1%;position:relative;transition:transform .5s;transform-origin:bottom}
+.blowing .dudu{transform:translateX(6px) rotate(10deg)}
+.blowing .bubu{transform:translateX(-6px) rotate(-10deg)}
+.puff,.smoke{opacity:0}
+.blowing .puff{animation:puff .9s ease}
+@keyframes puff{40%{opacity:1}}
+.out .fire{display:none}
+.out .smoke{opacity:.8;transition:opacity 1s}
+.fire{animation:flicker .25s infinite alternate;transform-box:fill-box;transform-origin:bottom}
+@keyframes flicker{to{transform:scale(1.15) rotate(5deg)}}
